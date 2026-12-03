@@ -3,11 +3,13 @@
   "version": "0.1.5",
   "title": {
     "zh": "模型分类",
-    "en": "Model organizer"
+    "en": "Model organizer",
+    "ru": "Менеджер моделей"
   },
   "summary": {
     "zh": "按渠道分类列出模型，支持通断测试与批量删除，报错一键翻译成中文。",
-    "en": "List models grouped by channel, test reachability, bulk delete, and translate errors into Chinese."
+    "en": "List models grouped by channel, test reachability, bulk delete, and translate errors into Chinese.",
+    "ru": "Список моделей по каналам, проверка доступности, удаление пачкой"
   },
   "category": "tools",
   "screenshots": [],

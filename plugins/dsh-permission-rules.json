@@ -3,11 +3,13 @@
   "version": "0.8.8",
   "title": {
     "zh": "权限规则",
-    "en": "Permission rules"
+    "en": "Permission rules",
+    "ru": "Правила разрешений"
   },
   "summary": {
     "zh": "Claude Code 风格的声明式权限规则：按序 allow/deny/ask 的 YAML 规则，匹配工具名、参数与工作区路径，带会话日志审计与热重载。",
-    "en": "Claude Code-style declarative permission rules: ordered allow/deny/ask YAML rules matching tool names, arguments and workspace paths, with session-log audit and hot reload."
+    "en": "Claude Code-style declarative permission rules: ordered allow/deny/ask YAML rules matching tool names, arguments and workspace paths, with session-log audit and hot reload.",
+    "ru": "Правила YAML в стиле Claude Code: разрешить, запретить, спросить"
   },
   "category": "tools",
   "screenshots": [],

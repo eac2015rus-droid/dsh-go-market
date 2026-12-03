@@ -3,11 +3,13 @@
   "version": "0.8.0",
   "title": {
     "zh": "Token War",
-    "en": "Token War"
+    "en": "Token War",
+    "ru": "Token War"
   },
   "summary": {
     "zh": "DSH 侧栏自动经营小游戏：任务生产、模型军团、厂商事件、蒸馏与离线成长，单屏纯本地。",
-    "en": "A lightweight idle war game for the DSH sidebar: task economy, model army, vendor events, distillation and offline growth; single-screen and local-only."
+    "en": "A lightweight idle war game for the DSH sidebar: task economy, model army, vendor events, distillation and offline growth; single-screen and local-only.",
+    "ru": "Лёгкая игра в боковой панели: экономика задач, армия моделей"
   },
   "category": "other",
   "screenshots": [

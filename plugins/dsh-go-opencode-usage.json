@@ -1,10 +1,15 @@
 {
   "name": "dsh-go-opencode-usage",
   "version": "0.1.0",
-  "title": { "zh": "Go 订阅额度", "en": "Go usage" },
+  "title": {
+    "zh": "Go 订阅额度",
+    "en": "Go usage",
+    "ru": "Расход Go"
+  },
   "summary": {
     "zh": "在输入框上方看 OpenCode Go 额度",
-    "en": "OpenCode Go usage in the composer strip"
+    "en": "OpenCode Go usage in the composer strip",
+    "ru": "Расход OpenCode Go в строке ввода"
   },
   "category": "tools",
   "screenshots": []

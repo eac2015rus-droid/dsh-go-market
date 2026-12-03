@@ -3,11 +3,13 @@
   "version": "0.2.9",
   "title": {
     "zh": "工作区",
-    "en": "Workspace"
+    "en": "Workspace",
+    "ru": "Рабочая область"
   },
   "summary": {
     "zh": "在侧栏浏览主机工作区：文本 / 图片 / 视频预览、手机上传、移动和删除，全部限制在工作区内",
-    "en": "Browse the host workspace from the sidebar: preview text, images and videos, upload from the phone, move and delete files, all confined to the workspace"
+    "en": "Browse the host workspace from the sidebar: preview text, images and videos, upload from the phone, move and delete files, all confined to the workspace",
+    "ru": "Просмотр рабочей области хоста из боковой панели: текст, картинки, видео"
   },
   "category": "tools",
   "screenshots": [],

@@ -3,11 +3,13 @@
   "version": "0.4.29",
   "title": {
     "zh": "用量与费用预算",
-    "en": "Usage and cost budgets"
+    "en": "Usage and cost budgets",
+    "ru": "Бюджеты расходов"
   },
   "summary": {
     "zh": "费用治理：按模型、会话与日期统计 token 与费用，预算上限带阈值告警与超限策略，并估算碳足迹。",
-    "en": "Cost governance: token/cost metering per model, session and day, budget caps with threshold alerts and over-limit policies, plus carbon-footprint estimates."
+    "en": "Cost governance: token/cost metering per model, session and day, budget caps with threshold alerts and over-limit policies, plus carbon-footprint estimates.",
+    "ru": "Учёт токенов и денег по модели, сессии и дню, лимиты и предупреждения"
   },
   "category": "productivity",
   "screenshots": [],

@@ -3,11 +3,13 @@
   "version": "5.10.0",
   "title": {
     "zh": "消息渠道",
-    "en": "Messaging"
+    "en": "Messaging",
+    "ru": "Мессенджеры"
   },
   "summary": {
     "zh": "把飞书、微信、QQ 机器人接进 DSH",
-    "en": "Connect messaging channels to DSH"
+    "en": "Connect messaging channels to DSH",
+    "ru": "Подключает каналы сообщений к DSH"
   },
   "category": "communication",
   "screenshots": []

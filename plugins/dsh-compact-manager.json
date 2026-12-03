@@ -3,11 +3,13 @@
   "version": "1.0.2",
   "title": {
     "zh": "压缩管理",
-    "en": "Compaction"
+    "en": "Compaction",
+    "ru": "Сжатие"
   },
   "summary": {
     "zh": "接管上下文压缩，可选模型压缩或本地机械折页",
-    "en": "Take over context compaction with a model or a local fold"
+    "en": "Take over context compaction with a model or a local fold",
+    "ru": "Берёт сжатие контекста на себя: моделью или локальной свёрткой"
   },
   "category": "tools",
   "screenshots": [],

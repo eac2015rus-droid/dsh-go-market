@@ -3,11 +3,13 @@
   "version": "5.10.17",
   "title": {
     "zh": "联网搜索",
-    "en": "Web search"
+    "en": "Web search",
+    "ru": "Веб-поиск"
   },
   "summary": {
     "zh": "免费的联网搜索",
-    "en": "Free web search"
+    "en": "Free web search",
+    "ru": "Бесплатный веб-поиск"
   },
   "category": "tools",
   "screenshots": []

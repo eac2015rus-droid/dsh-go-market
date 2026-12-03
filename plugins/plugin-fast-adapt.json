@@ -3,11 +3,13 @@
   "version": "0.5.5",
   "title": {
     "zh": "插件快速适配",
-    "en": "Plugin Fast Adapt"
+    "en": "Plugin Fast Adapt",
+    "ru": "Быстрая адаптация"
   },
   "summary": {
     "zh": "DSH 插件升级适配与破坏性变更核查，兼五形态插件脚手架与宿主启动诊断",
-    "en": "Fast adapt DSH plugins for breaking changes, scaffolding, and startup diagnostics"
+    "en": "Fast adapt DSH plugins for breaking changes, scaffolding, and startup diagnostics",
+    "ru": "Адаптирует плагины DSH к ломающим изменениям и диагностирует запуск"
   },
   "category": "tools",
   "screenshots": [],

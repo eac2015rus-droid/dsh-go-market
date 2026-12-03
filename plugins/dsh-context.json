@@ -3,11 +3,13 @@
   "version": "0.87.2",
   "title": {
     "zh": "上下文管理",
-    "en": "Context"
+    "en": "Context",
+    "ru": "Контекст"
   },
   "summary": {
     "zh": "看清并管理上下文用量",
-    "en": "Inspect and manage context usage"
+    "en": "Inspect and manage context usage",
+    "ru": "Смотреть и управлять расходом контекста"
   },
   "category": "tools",
   "screenshots": []

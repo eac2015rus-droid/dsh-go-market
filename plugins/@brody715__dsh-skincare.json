@@ -3,11 +3,13 @@
   "version": "0.2.0",
   "title": {
     "zh": "护肤知识库",
-    "en": "Skin care"
+    "en": "Skin care",
+    "ru": "Уход за кожей"
   },
   "summary": {
     "zh": "有出处的护肤科普与分诊助手：13 个中文知识模块、原文来源索引、学习路径、皮肤状态评估与目标跟踪",
-    "en": "AAD-sourced skin-care knowledge base: 13 cited Chinese modules, source index, learning path, skin assessment and goal tracking"
+    "en": "AAD-sourced skin-care knowledge base: 13 cited Chinese modules, source index, learning path, skin assessment and goal tracking",
+    "ru": "База знаний по уходу за кожей из AAD: 13 модулей со ссылками на источники"
   },
   "category": "other",
   "screenshots": [],

@@ -3,11 +3,13 @@
   "version": "0.1.0",
   "title": {
     "zh": "余额 · 单价",
-    "en": "Balance & price"
+    "en": "Balance & price",
+    "ru": "Баланс и цены"
   },
   "summary": {
     "zh": "输入框上方看 DeepSeek 余额、当前模型单价（峰/谷）和今日/本月估算花费，不做 token 统计",
-    "en": "DeepSeek balance, current peak/off-peak token prices and estimated today/month spend — money only, no token statistics"
+    "en": "DeepSeek balance, current peak/off-peak token prices and estimated today/month spend — money only, no token statistics",
+    "ru": "Баланс DeepSeek, цены в час пик и вне его, расход за день и месяц"
   },
   "category": "tools",
   "screenshots": [],

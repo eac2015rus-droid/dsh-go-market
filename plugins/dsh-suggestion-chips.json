@@ -3,11 +3,13 @@
   "version": "0.3.4",
   "title": {
     "zh": "回复建议按钮",
-    "en": "Suggestion Chips"
+    "en": "Suggestion Chips",
+    "ru": "Подсказки-кнопки"
   },
   "summary": {
     "zh": "每条回复下方显示可点击建议按钮：suggest_actions 工具与立场排序、L0 确定性兜底、高危操作草稿门禁与已采纳标记",
-    "en": "Clickable suggestion chips under every reply: suggest_actions tool, Level 0 deterministic fallback, high-risk draft gate, and adoption indicator"
+    "en": "Clickable suggestion chips under every reply: suggest_actions tool, Level 0 deterministic fallback, high-risk draft gate, and adoption indicator",
+    "ru": "Кликабельные подсказки под каждым ответом"
   },
   "category": "productivity",
   "screenshots": [

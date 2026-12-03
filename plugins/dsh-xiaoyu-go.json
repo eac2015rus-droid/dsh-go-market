@@ -3,11 +3,13 @@
   "version": "1.0.1",
   "title": {
     "zh": "小鱼",
-    "en": "Xiaoyu"
+    "en": "Xiaoyu",
+    "ru": "Xiaoyu"
   },
   "summary": {
     "zh": "按会话开启小鱼，依据实际模型 ID 应用已授权的云端系统提示词。",
-    "en": "Enable Xiaoyu per conversation to apply authorized cloud system prompts matching the current model."
+    "en": "Enable Xiaoyu per conversation to apply authorized cloud system prompts matching the current model.",
+    "ru": "Включает Xiaoyu для беседы и подставляет облачные системные промпты"
   },
   "category": "tools",
   "screenshots": [],

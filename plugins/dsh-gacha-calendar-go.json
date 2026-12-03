@@ -3,11 +3,13 @@
   "version": "0.13.1",
   "title": {
     "zh": "二游日历 · 手机版",
-    "en": "Gacha Calendar Go"
+    "en": "Gacha Calendar Go",
+    "ru": "Календарь гачи"
   },
   "summary": {
     "zh": "原生查看二游卡池与活动排期，支持关注游戏、搜索、倒计时和手动刷新。",
-    "en": "Native gacha and event schedules with game selection, search, countdowns and manual refresh."
+    "en": "Native gacha and event schedules with game selection, search, countdowns and manual refresh.",
+    "ru": "Расписание гачи и событий с выбором игры, поиском и отсчётом"
   },
   "category": "tools",
   "screenshots": [],

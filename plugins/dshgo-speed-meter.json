@@ -3,11 +3,13 @@
   "version": "0.1.0",
   "title": {
     "zh": "dshgo-speed-meter",
-    "en": "dshgo-speed-meter"
+    "en": "dshgo-speed-meter",
+    "ru": "Спидометр"
   },
   "summary": {
     "zh": "自包含的模型输出速度计",
-    "en": "Self-contained output speed meter"
+    "en": "Self-contained output speed meter",
+    "ru": "Самодостаточный счётчик скорости вывода"
   },
   "category": "tools",
   "screenshots": [],

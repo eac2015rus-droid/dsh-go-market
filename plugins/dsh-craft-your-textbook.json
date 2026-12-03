@@ -3,11 +3,13 @@
   "version": "2.0.2",
   "title": {
     "zh": "造书工作台",
-    "en": "Textbook Workbench"
+    "en": "Textbook Workbench",
+    "ru": "Учебник"
   },
   "summary": {
     "zh": "把教材 PDF 加工成 AI 老师能直接拿去上课的教学蓝本，或一本能读的教材。六阶段流水线，关键决定停下来等用户拍板。",
-    "en": "Turns textbook PDFs into a teaching blueprint an AI tutor can teach from, or a readable textbook: a six-stage pipeline whose checkpoints wait for the user."
+    "en": "Turns textbook PDFs into a teaching blueprint an AI tutor can teach from, or a readable textbook: a six-stage pipeline whose checkpoints wait for the user.",
+    "ru": "Превращает PDF-учебник в план занятий для ИИ-репетитора"
   },
   "category": "productivity",
   "screenshots": [

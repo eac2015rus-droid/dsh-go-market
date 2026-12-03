@@ -3,11 +3,13 @@
   "version": "0.5.35",
   "title": {
     "zh": "跨会话记忆",
-    "en": "Cross-session memory"
+    "en": "Cross-session memory",
+    "ru": "Память между сессиями"
   },
   "summary": {
     "zh": "有界、带审批门的跨会话记忆：ctx.memory 服务、零依赖 SQLite 存储、memory 工具与冻结快照注入。",
-    "en": "Bounded, approval-gated cross-session memory: a ctx.memory seam with a zero-dependency SQLite provider, a memory tool, and frozen snapshot injection."
+    "en": "Bounded, approval-gated cross-session memory: a ctx.memory seam with a zero-dependency SQLite provider, a memory tool, and frozen snapshot injection.",
+    "ru": "Ограниченная память с подтверждением на SQLite между сессиями"
   },
   "category": "tools",
   "screenshots": [],

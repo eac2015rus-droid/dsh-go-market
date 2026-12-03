@@ -3,11 +3,13 @@
   "version": "0.1.1",
   "title": {
     "zh": "跨对话提取",
-    "en": "Cross-chat recall"
+    "en": "Cross-chat recall",
+    "ru": "Память бесед"
   },
   "summary": {
     "zh": "把其他对话里的提问和结论按关键词找出来；用户提「之前的事」时模型先查历史对话，再联网",
-    "en": "Search your other conversations for past Q&A; the model checks history first, then the web"
+    "en": "Search your other conversations for past Q&A; the model checks history first, then the web",
+    "ru": "Ищет прошлые вопросы и ответы в других ваших беседах"
   },
   "category": "productivity",
   "screenshots": [],
